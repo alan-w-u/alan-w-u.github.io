@@ -1,0 +1,24 @@
+.contacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  margin: var(--space-12) 0;
+
+  a {
+    transition: var(--duration-md) ease-out;
+
+    img {
+      height: var(--space-12);
+      filter: brightness(0);
+    }
+  }
+}
+
+@media (hover: hover) {
+  .contacts {
+    a:hover {
+      transform: translateY(calc(-1 * var(--space-2)));
+    }
+  }
+}
