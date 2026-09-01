@@ -1,0 +1,19 @@
+.thumbnail {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  img {
+    border: var(--border-size-md) solid var(--color-neutral-100);
+    border-radius: var(--border-radius-md);
+    transition: var(--duration-xs) ease-out;
+  }
+}
+
+@media (hover: hover) {
+  .thumbnail:hover {
+    img {
+      border-color: var(--color-azure);
+    }
+  }
+}
