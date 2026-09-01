@@ -1,0 +1,11 @@
+.invitation {
+  color: var(--color-neutral-600);
+  font-size: var(--font-size-lg);
+  line-height: 1.5;
+  text-align: center;
+}
+
+.postscript {
+  color: var(--color-neutral-400);
+  font-size: var(--font-size-sm);
+}
