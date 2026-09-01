@@ -1,0 +1,15 @@
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0 var(--space-1);
+  list-style: none;
+
+  li {
+    padding: var(--space-1) var(--space-3);
+    border: var(--border-size-sm) solid var(--color-neutral-200);
+    border-radius: var(--border-radius-lg);
+    color: var(--color-neutral-700);
+    font-size: var(--font-size-sm);
+  }
+}
