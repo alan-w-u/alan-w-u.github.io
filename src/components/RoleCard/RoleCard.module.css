@@ -1,0 +1,70 @@
+.roleCard {
+  min-width: 0;
+  max-width: var(--space-144);
+  gap: var(--space-4);
+  padding: var(--space-6);
+}
+
+.header {
+  display: flex;
+  gap: inherit;
+
+  img {
+    height: var(--space-20);
+    border: var(--border-size-sm) solid var(--color-neutral-100);
+    border-radius: var(--border-radius-lg);
+  }
+
+  h5 {
+    color: var(--color-jade);
+    font-weight: normal;
+  }
+
+  p {
+    color: var(--color-neutral-600);
+
+    span {
+      white-space: nowrap;
+    }
+  }
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding-left: var(--space-6);
+  list-style-type: square;
+
+  li {
+    &::marker {
+      color: var(--color-jade);
+    }
+  }
+}
+
+.gallery {
+  display: flex;
+  overflow-x: auto;
+  gap: var(--space-2);
+  padding: 0 var(--space-1);
+  list-style: none;
+  scrollbar-color: color-mix(in srgb, var(--color-azure) 50%, var(--color-neutral-0)) transparent;
+}
+
+.thumbnail {
+  img {
+    width: var(--space-48);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    img {
+      align-self: flex-start;
+      height: var(--space-24);
+    }
+  }
+}
