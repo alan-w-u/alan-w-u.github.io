@@ -1,0 +1,57 @@
+.timeline {
+  --item-gap: var(--space-6);
+  --marker-size: var(--space-4);
+  --marker-offset-top: calc(var(--space-12) + var(--space-2));
+  --marker-center: calc(var(--marker-offset-top) + var(--marker-size) / 2);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: var(--marker-size) auto;
+  column-gap: var(--space-8);
+  padding-bottom: var(--item-gap);
+
+  &:last-child {
+    padding-bottom: 0;
+
+    .axis {
+      &::before {
+        content: none;
+      }
+    }
+  }
+}
+
+.axis {
+  position: relative;
+  display: flex;
+  justify-content: center;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: var(--marker-center);
+    bottom: calc(-1 * (var(--item-gap) + var(--marker-center)));
+    left: 50%;
+    width: var(--border-size-md);
+    background: var(--color-neutral-200);
+    transform: translateX(-50%);
+  }
+}
+
+.marker {
+  position: relative;
+  z-index: 1;
+  width: var(--marker-size);
+  height: var(--marker-size);
+  margin-top: var(--marker-offset-top);
+  border: var(--border-size-md) solid var(--color-jade);
+  border-radius: 50%;
+  background: var(--color-ghost);
+}
+
+@media (max-width: 768px) {
+  .item {
+    column-gap: var(--space-4);
+  }
+}
